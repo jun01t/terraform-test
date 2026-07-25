@@ -1,6 +1,8 @@
 # Terraform 静的サイト公開（S3 + CloudFront + Route53）
 
-S3 に静的ファイルを置き、CloudFront 経由で HTTPS 公開し、Route53 で独自ドメインを割り当てます。
+Terraform に慣れることを目的に、S3 + CloudFront + Route53 による静的サイト公開をゼロから構築した検証用リポジトリです。
+
+S3 に静的ファイルを置き、CloudFront 経由で HTTPS 公開し、必要に応じて Route53 で独自ドメインを割り当てます。
 
 ## 構成
 
